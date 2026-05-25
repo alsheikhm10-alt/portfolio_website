@@ -10,16 +10,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/OhACD/website.git"
+    "url": "git+https://github.com/alsheikhm10-alt/website.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/OhACD/website/issues"
+    "url": "https://github.com/alsheikhm10-alt/website/issues"
   },
-  "homepage": "https://github.com/OhACD/website#readme",
+  "homepage": "https://github.com/alsheikhm10-alt/website#readme",
   "devDependencies": {
     "autoprefixer": "^10.4.22",
     "postcss": "^8.5.6",

@@ -79,7 +79,7 @@ The project emphasizes:
 1. **Clone the repository:**
 
 ```bash
-git clone https://github.com/OhACD/website
+git clone https://github.com/alsheikhm10-alt/website
 cd website
 ```
 
@@ -327,7 +327,7 @@ Contributions are welcome! Please:
 ## Contact
 
 - **Email**: imadeldeen007@gmail.com
-- **GitHub**: [OhACD](https://github.com/OhACD)
+- **GitHub**: [Elsheikh Musa](https://github.com/alsheikhm10-alt)
 
 ---
 
